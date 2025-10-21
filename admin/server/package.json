@@ -1,0 +1,28 @@
+{
+  "name": "@clidekit/admin-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch index.ts",
+    "start": "bun run index.ts",
+    "db:migrate": "bun run db/migrate.ts",
+    "db:seed": "bun run db/seed.ts"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "better-sqlite3": "^9.4.0",
+    "bcrypt": "^5.1.1",
+    "jose": "^5.2.0",
+    "zod": "^3.22.4",
+    "front-matter": "^4.0.2",
+    "marked": "^12.0.0",
+    "simple-git": "^3.22.0",
+    "nanoid": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/bcrypt": "^5.0.2",
+    "bun-types": "latest"
+  }
+}

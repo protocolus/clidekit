@@ -1,0 +1,32 @@
+{
+  "name": "clidekit",
+  "version": "1.0.0",
+  "description": "Curated Claude Code marketplace with components from multiple sources",
+  "private": true,
+  "workspaces": [
+    "admin/server",
+    "admin/client",
+    "website"
+  ],
+  "scripts": {
+    "admin:server": "cd admin/server && bun run dev",
+    "admin:client": "cd admin/client && bun run dev",
+    "admin:dev": "concurrently \"bun run admin:server\" \"bun run admin:client\"",
+    "website:dev": "cd website && bun run dev",
+    "website:build": "cd website && bun run build",
+    "db:migrate": "cd admin/server && bun run db:migrate",
+    "db:seed": "cd admin/server && bun run db:seed"
+  },
+  "keywords": [
+    "claude-code",
+    "marketplace",
+    "plugins",
+    "agents",
+    "commands"
+  ],
+  "author": "Protocolus",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
